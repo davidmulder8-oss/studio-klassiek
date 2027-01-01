@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://formsubmit.co; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio huren | Studio Klassiek</title>
+<meta name="description" content="Huur de DJ-studio of Produce-studio van Studio Klassiek in Den Bosch en werk zelf, zonder docent. Vanaf 30 minuten.">
+<link rel="icon" href="favicon.ico">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="inner">
+
+<a class="skip" href="#main">Naar de inhoud</a>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Studio Klassiek, naar de startpagina">
+    <img src="assets/logo-cream.png" width="657" height="285" alt="Studio Klassiek">
+  </a>
+  <div class="head-actions">
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Hoofdmenu" hidden>
+  <a href="self-service.html"><span class="m-text"><span class="m-label">Studio huren</span><small>DJ-studio en Produce-studio per 30 minuten</small></span></a>
+  <a href="pakketten.html"><span class="m-text"><span class="m-label">Lessen en pakketten</span><small>DJ- of Produce-lessen, 5 of 10 per pakket</small></span></a>
+  <a href="studio.html"><span class="m-text"><span class="m-label">De studio</span><small>De ruimtes en de apparatuur</small></span></a>
+  <a href="over-ons.html"><span class="m-text"><span class="m-label">Over ons</span><small>Wie we zijn en voor wie we er zijn</small></span></a>
+</nav>
+
+<main id="main" class="page">
+  <div class="block">
+    <p class="crumb"><a href="index.html">Studio Klassiek</a></p>
+    <h1 class="page-title">Studio huren</h1>
+    <p class="intro">Werk zelf, zonder docent, in de DJ-studio of de Produce-studio in Den Bosch. Kies je studio, een dag en een tijd. Vanaf 30 minuten.</p>
+
+    <div class="wheel-wrap">
+      <div class="wheel" id="wheel" aria-hidden="true">
+        <span class="w-ring"></span>
+        <svg class="w-ticks" id="wheelTicks" viewBox="0 0 100 100" aria-hidden="true"></svg>
+        <span class="w-bezel"></span>
+        <span class="platter">
+          <span class="mark m1"><i></i></span><span class="mark m2"><i></i></span><span class="mark m3"><i></i></span><span class="mark m4"><i></i></span>
+          <span class="label"><img src="assets/logo-cream.png" width="657" height="285" alt=""></span>
+        </span>
+        <span class="w-sheen"></span>
+        <span class="w-spindle"></span>
+      </div>
+    </div>
+    <section class="soon-box" aria-labelledby="soonTitle">
+      <h2 id="soonTitle">De studio's openen binnenkort</h2>
+      <p>Verwachte opening: <span class="todo" id="openingDate">datum volgt</span>. Laat je e-mailadres achter en je hoort als eerste wanneer je kunt boeken.</p>
+      <form id="earlyForm" class="early-form" novalidate>
+        <label class="sr-only" for="earlyEmail">E-mailadres</label>
+        <input id="earlyEmail" name="email" type="email" autocomplete="email" maxlength="120" placeholder="E-mailadres" required>
+        <button class="btn" type="submit"><span>Houd me op de hoogte</span><i class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+      </form>
+      <p class="early-msg" id="earlyMsg" role="status"></p>
+      <p class="soon-alt">Wil je nu al aan de slag? <a class="textlink" href="lessen-boeken.html">Vraag een les of kennismaking aan</a>.</p>
+    </section>
+
+    <div class="booking" id="ssBooking">
+      <div class="book-form flat">
+
+        <fieldset class="step">
+          <legend><span class="num">1</span> Kies je studio</legend>
+          <div class="rooms" id="rooms" role="radiogroup" aria-label="Studio"></div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="num">2</span> Duur, dag en tijd</legend>
+          <div class="durations" id="durations" role="radiogroup" aria-label="Duur">
+            <label><input type="radio" name="duration" value="30"><span>30 min</span></label>
+            <label><input type="radio" name="duration" value="60" checked><span>1 uur</span></label>
+            <label><input type="radio" name="duration" value="90"><span>1,5 uur</span></label>
+            <label><input type="radio" name="duration" value="120"><span>2 uur</span></label>
+            <label><input type="radio" name="duration" value="180"><span>3 uur</span></label>
+            <label><input type="radio" name="duration" value="240"><span>4 uur</span></label>
+          </div>
+          <div class="cal" id="cal" aria-label="Kalender"></div>
+          <p class="mini" id="slotHead">Kies eerst een studio.</p>
+          <div class="slots" id="slots" aria-live="polite"></div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="num">3</span> Bevestigen</legend>
+                    <details class="key-agreement">
+            <summary>Sleutelovereenkomst lezen</summary>
+            <div class="key-body">
+              <div class="callout">
+      <h2>Stroomuitval</h2>
+      <p>Valt de stroom uit, dan heb je 5 minuten om in te pakken en de ruimte te verlaten.</p>
+    </div>
+
+    <h2>1. Ontvangst van toegangsmiddel</h2>
+    <p>De cursist verklaart het omschreven toegangsmiddel in goede staat te hebben ontvangen. Het toegangsmiddel blijft eigendom van Studio Klassiek.</p>
+    <p>In de overeenkomst worden vastgelegd:</p>
+    <ul class="ticks">
+      <li>Type toegangsmiddel (sleutel, tag, pas of anders)</li>
+      <li>Sleutelnummer of identificatie en het aantal</li>
+      <li>Datum en tijd van uitgifte</li>
+      <li>Eventuele borg (in euro)</li>
+      <li>Toegestane ruimte(s)</li>
+      <li>Periode van het toegangsrecht</li>
+      <li>Lestijden en aanvullende toestemming</li>
+    </ul>
+
+    <h2>2. Persoonlijk gebruik en toegang</h2>
+    <p>Toegang is uitsluitend toegestaan tijdens afgesproken lessen of met voorafgaande uitdrukkelijke toestemming van Studio Klassiek. Het toegangsmiddel is persoonlijk: de cursist leent het niet uit, draagt het niet over en laat het niet namaken of kopiëren zonder voorafgaande schriftelijke toestemming. Het geeft geen recht op vrij oefenen buiten de afgesproken tijden.</p>
+
+    <h2>3. Veiligheid en afsluiten</h2>
+    <p>De cursist bewaart het toegangsmiddel zorgvuldig, laat geen onbevoegden binnen en sluit na gebruik deuren en ramen volgens de studio-instructies. Apparatuur en verlichting worden volgens die instructies uitgeschakeld en de studio wordt netjes achtergelaten. Bij twijfel over de beveiliging wordt Studio Klassiek direct geïnformeerd.</p>
+
+    <h2>4. Verlies, diefstal of defect</h2>
+    <p>Verlies, diefstal, een defect of een vermoeden van misbruik wordt onmiddellijk gemeld bij de contactpersoon van Studio Klassiek. Studio Klassiek kan het toegangsmiddel blokkeren of vervangen en de toegang beveiligen. Aantoonbare, redelijke kosten worden alleen op de cursist verhaald voor zover het verlies of de schade aan de cursist kan worden toegerekend. Er geldt geen automatische vaste boete.</p>
+
+    <h2>5. Teruggave en beëindiging</h2>
+    <p>De cursist levert het toegangsmiddel uiterlijk op de laatste dag van het toegangsrecht in, of eerder op redelijk verzoek van Studio Klassiek als daarvoor een gerechtvaardigde reden bestaat. Studio Klassiek bevestigt de ontvangst. Een afzonderlijk overeengekomen sleutelborg wordt terugbetaald, behoudens wettelijk toegestane verrekening van vaststaande vorderingen.</p>
+
+    <h2>6. Relatie met lessen en minderjarige cursisten</h2>
+    <p>Deze sleutelovereenkomst is een aanvulling op de lesafspraken en huisregels. Zij geeft op zichzelf geen recht op onbeperkte toegang. Bij tegenstrijdigheid gelden dwingendrechtelijke regels en individueel schriftelijk gemaakte afspraken. Voor een cursist jonger dan 18 jaar tekent een ouder of wettelijke voogd mee voor toestemming voor het sleutelgebruik en deze afspraken.</p>
+
+    <h2>Ondertekening</h2>
+    <p>Partijen bevestigen de ontvangst van het toegangsmiddel en hun akkoord met deze afspraken. Studio Klassiek en de cursist tekenen met plaats, datum, naam en handtekening. Bij een cursist jonger dan 18 jaar tekent ook een ouder of wettelijke voogd. Bij teruggave bevestigt Studio Klassiek datum, tijd en aantal.</p>
+              <p><a class="textlink" href="assets/sleutelovereenkomst.pdf" target="_blank" rel="noopener">Open de sleutelovereenkomst (PDF)</a></p>
+            </div>
+          </details>
+          <div id="gate"></div>
+          <p class="error" id="formError" role="alert" hidden></p>
+        </fieldset>
+      </div>
+
+      <aside class="summary" aria-label="Overzicht">
+        <dl>
+          <dt>Studio</dt><dd id="sRoom">Nog niet gekozen</dd>
+          <dt>Datum</dt><dd id="sDate">Nog niet gekozen</dd>
+          <dt>Tijd</dt><dd id="sTime">Nog niet gekozen</dd>
+          <dt>Duur</dt><dd id="sDur">1 uur</dd>
+        </dl>
+      </aside>
+    </div>
+
+    <div class="done" id="done" hidden tabindex="-1">
+      <h3 id="doneTitle">Bedankt!</h3>
+      <p id="doneText"></p>
+      <div class="done-actions" id="doneActions"></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer big">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <img src="assets/logo-cream.png" width="657" height="285" alt="Studio Klassiek">
+      <p>Draai. Produceer. Groei.</p>
+    </div>
+    <nav aria-label="Footer menu">
+      <h4>Menu</h4>
+      <a href="index.html">Home</a>
+      <a href="self-service.html">Studio huren</a>
+      <a href="pakketten.html">Lessen en pakketten</a>
+      <a href="studio.html">De studio</a>
+      <a href="over-ons.html">Over ons</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <nav aria-label="Meer">
+      <h4>Meer</h4>
+      <a href="index.html#early">Houd me op de hoogte</a>
+    </nav>
+    <nav aria-label="Juridisch">
+      <h4>Juridisch</h4>
+      <a href="privacy.html">Privacybeleid</a>
+      <a href="voorwaarden.html">Algemene voorwaarden</a>
+      <a href="boekingsvoorwaarden.html">Boekingsvoorwaarden</a>
+    </nav>
+    <div>
+      <h4>Contact</h4>
+      <a data-c-mail href="mailto:studioklassiek.db@gmail.com">studioklassiek.db@gmail.com</a>
+      <a data-c-tel href="tel:+31626232734">06 26232734</a>
+    </div>
+  </div>
+  <p class="copy">&copy; 2026 Studio Klassiek</p>
+</footer>
+
+<script src="common.js"></script>
+<script src="content.js"></script>
+<script src="selfservice.js"></script>
+<script src="early.js"></script>
+<script src="wheel.js"></script>
+</body>
+</html>
